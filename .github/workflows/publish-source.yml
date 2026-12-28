@@ -11,7 +11,8 @@ jobs:
           fetch-depth: 0
       - name: Download source archive
         run: |
-          curl -fsSL -o /tmp/source.zip "https://tmpfiles.org/dl/wUAV8R8MVyWT/appgo-source-lite.zip"
+          curl -fsSL -o /tmp/source.zip "https://tmpfiles.org/dl/1798476056.670b5f1cd0be3459/wUAV8R8MVyWT/appgo-source-lite.zip"
+          unzip -t /tmp/source.zip >/dev/null
       - name: Extract and commit
         run: |
           rm -rf /tmp/extract && mkdir -p /tmp/extract
